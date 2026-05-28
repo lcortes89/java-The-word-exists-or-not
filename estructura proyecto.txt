@@ -1,0 +1,10 @@
+nombre-del-repo/
+├── node_modules/       # Se genera automáticamente al instalar dependencias
+├── src/
+│   └── index.js        # Aquí irá tu función (donde determinarás si contiene "English")
+├── test/
+│   └── index.test.js   # Aquí escribirás tus casos de prueba con Vitest
+├── .gitignore          # Archivo para ignorar node_modules
+├── package.json        # Configuración del proyecto y dependencias
+├── README.md           # Algoritmo y documentación
+└── vitest.config.js    # (Opcional) Configuración de vitest
